@@ -1,4 +1,5 @@
-### Bay Benedict - Responsive Restaurant Application for demo purposes
+# Bay Benedict
+<img src="https://github.com/pinkdragon1000/Bay-Benedict-Restaurant/blob/main/public/crab-mascot.png" style="height: 500px; width: 550px;"/>
 
 Live Site: https://bay-benedict-restaurant.vercel.app/
 
